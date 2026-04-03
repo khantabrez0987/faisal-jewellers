@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "Celestial Diamond Ring",
+    "description": "A sculpted 18k gold band set with a brilliant center diamond and hand-finished detailing.",
+    "price": 2490,
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1200&q=80",
+    "category": "Rings",
+    "inStock": true,
+    "rating": 4.9,
+    "reviews": 214,
+    "isListed": true
+  },
+  {
+    "id": "2",
+    "name": "Pearl Cascade Necklace",
+    "description": "Freshwater pearls layered on a delicate gold chain for an elegant evening silhouette.",
+    "price": 980,
+    "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=80",
+    "category": "Necklaces",
+    "inStock": true,
+    "rating": 4.8,
+    "reviews": 146,
+    "isListed": true
+  },
+  {
+    "id": "3",
+    "name": "Sapphire Drop Earrings",
+    "description": "Deep blue sapphires framed with pavé accents and balanced for graceful movement.",
+    "price": 1320,
+    "image": "https://images.unsplash.com/photo-1635767798638-3e25273a8236?auto=format&fit=crop&w=1200&q=80",
+    "category": "Earrings",
+    "inStock": true,
+    "rating": 4.7,
+    "reviews": 93,
+    "isListed": true
+  },
+  {
+    "id": "4",
+    "name": "Aurora Tennis Bracelet",
+    "description": "A refined bracelet with hand-matched stones and a secure clasp for all-day wear.",
+    "price": 1740,
+    "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1200&q=80",
+    "category": "Bracelets",
+    "inStock": true,
+    "rating": 4.8,
+    "reviews": 109,
+    "isListed": true
+  },
+  {
+    "id": "6",
+    "name": "Ruby Halo Ring",
+    "description": "A vivid ruby centerpiece surrounded by white stones on a polished white-gold band.",
+    "price": 2860,
+    "image": "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=1200&q=80",
+    "category": "Rings",
+    "inStock": true,
+    "rating": 4.9,
+    "reviews": 87,
+    "isListed": true
+  }
+]
